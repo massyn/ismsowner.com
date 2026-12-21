@@ -19,12 +19,11 @@ jobs:
         run: |
           mkdocs build -f mkdocs.yml -d dist -c --no-directory-urls
       - name: Publish to Cloudflare
-        uses: cloudflare/pages-action@v1
+        uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: 'ismsowner'
-          directory: './dist'
+          command: pages deploy ./dist --project-name=ismsowner
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Notify ntfy (success)
