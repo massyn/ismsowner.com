@@ -1,37 +1,63 @@
 # ISMS List of Definitions
 
-Here is our big ISMS list with definitions. Find below all of the common terms which you may need to know in order to implement and operate your [Information Security Management System](what-is-an-isms.md).
+The terms you're likely to meet while implementing and running an [Information Security Management System](what-is-an-isms.md), in alphabetical order (in case that isn't completely obvious).
 
-Note that the definitions contained here are our own and should be sufficient for you to gain an understanding of the term and how it plays a role in your ISMS. If you instead for some reason require the "official" definition, you will instead need to consult ISO 27000 and other relevant Standards.
+These are our own definitions, meant to help you understand what each term means for your ISMS. If you need the official wording, check the terms and definitions in the relevant ISO standard.
 
-Just in case it isn't completely obvious, note that this list of ISMS definitions are in alphabetical order:
+## Accept (risk)
 
-* **Accept (risk)**: The organization is choosing not to put in place any controls and will proceed with the understanding that if the risk eventuates they will just deal with it. This action is taken most frequently when there is a risk of low consequence that is within the organization's risk appetite. It may not be cost effective or possible to implement any controls. Learn more about this in our article on [ISMS Risk Assessment](risk-assessment.md).
+You choose not to put any controls in place, and deal with the consequences if the risk happens. This usually suits a low-consequence risk that's within your organisation's risk appetite, where controls aren't possible or aren't worth the cost. Learn more in [ISMS Risk Assessment](risk-assessment.md).
 
-* **Consequence**: The impact, or consequence, to the organization if a risk is realized. The things that we were worried about happening does actually happen. For example, you may have a risk relating to the defacement of your company website. What is the impact (consequence) to the company if that defacement does occur? There are a number of factors that need to be considered including financial, reputational and operational impacts. Learn more about this in our article on [ISMS Risk Assessment](risk-assessment.md).
+## Consequence
 
-* **Control**: An action or process that we put in place in an effort to lower the likelihood or impact of a risk. For example, an employee exit checklist is in place to help ensure that employees who have left the business are no longer in control of an company-owned assets.
+The impact on your organisation if a risk happens. Say you have a risk that your website is defaced. What does that cost you? Think about money, reputation and operations. Learn more in [ISMS Risk Assessment](risk-assessment.md).
 
-* **Control Objective**: Think of these as the subjects, categories or topics for the controls that you are putting in place. The control objective defines the overall purpose or goal of the controls which sit underneath. For example, the Annex A control objective named _"System and application access control"_ has the defined objective _"to prevent unauthorized access to systems and applications"_. Any controls which are working towards this defined objective will link back to this Control Objective. 
+## Control
 
-* **ISMS**: Information Security Management System. The defined processes, procedures and documentation that is structured with the goal of protecting the Confidentiality, Integrity and Availability of your organization's data. For more detail, see [What is an Information Security Management System (ISMS)](what-is-an-isms.md)?
+An action or process that lowers the likelihood or impact of a risk. For example, an exit checklist helps make sure people who leave no longer hold company assets.
 
-* **ISO 27001 / ISO 27002 / ISO 270XX**: These are ISO Standards which detail in great depth how an ISMS operates end-to-end. If you are starting out on your ISMS journey, begin by reading the ISO 27001 Standard to gain a high level understanding of the components which you will need to consider for your ISMS. You will be judged against the requirements listed in ISO 27001, so it is absolutely necessary that you are aware of what you need to do. Don't be too intimidated, the ISO 27001 document is only about a dozen pages long. There are over a dozen different ISO Standards which may also be applicable to your ISMS, we go into all of these in a separate article, [ISMS ISO Standards](isms-iso-standards-summarised-list.md), so have a read to gain understanding of the purpose that each of these documents serve.
+## Control objective
 
-* **Likelihood**: What is the chance of a risk occurring. For example, you may have a risk related to the flooding of your computer room. How likely is it that this risk will come to fruition? There are different types of data that you could use as input here, such as historical internal data as maybe it has flood every year for the last 5 years, but also data from external sources such as government environmental flood data, or in the event of many cyber risks, external industry trend data. Learn more about this in our article on [ISMS Risk Assessment](risk-assessment.md).
+The overall goal that a group of controls works towards, such as preventing unauthorised access to systems. ISO 27001:2013 grouped its Annex A controls under control objectives. The [2022 version](iso27001-2022-transition.md) dropped them, but you'll still see the term in older documents and other frameworks.
 
-* **Measure**: This is what you are putting in place to monitor your controls in order to determine if they are effective. For example, you may have a monthly measure that captures the number of users who have been breached due to phishing emails, which is linked back to a control for ensuring that all of your users have received training to understand how to identify phishing. If you have 0 users who have been breached each month, this is an indication that your control may be effective. The term is largely interchangeable with widely used term of "ISMS Metric".
+## ISMS
 
-* **Metric**: This is what you are putting in place to monitor your controls to determine if they are successful. For example, you may have a monthly measure that captures the number of users who have been breached due to phishing emails, which is linked back to a control for ensuring that all of your users have received training to understand how to identify phishing. If you have 0 users who have been breached each month, this is an indication that your control may be effective. The term is largely interchangeable with the more formal term of "ISMS Measure".
+Information Security Management System. The processes, procedures and documentation you use to protect the [confidentiality, integrity and availability](what-is-the-cia-in-the-isms.md) of your organisation's information. See [What is an Information Security Management System (ISMS)](what-is-an-isms.md).
 
-* **Mitigate (risk)**: Action will be taken to reduce the likelihood or consequence/impact to a level that is more acceptable. You are not choosing to just "Accept" the risk. For example, you may have an ISMS risk relating to defacement of a company website. You choose to "Mitigate" this risk by putting in place a control to ensure that regular security vulnerability scans are performed over the website. The regular security vulnerability scans should be effective in reducing the likelihood of the defacement, as there is a lower chance that vulnerabilities will exist on the website which could be potentially exploited by a malicious actor. Learn more about this in our article on [ISMS Risk Assessment](risk-assessment.md).
+## ISO 27001, ISO 27002 and the ISO 270xx family
 
-* **Risk**: This is anything that could possibly go wrong and have an undesirable impact on your organization. Learn more about this in our article on [ISMS Risk Assessment](risk-assessment.md).
+The ISO standards for running an ISMS. Start with ISO 27001, because its requirements are what you'll be judged against. Don't be too intimidated, it's short (around 20 pages). There are many more in the family, covered in [ISMS ISO Standards: summarised list](isms-iso-standards-summarised-list.md).
 
-* **Risk Assessment**: The process used to identify risks which may impact your environment. These risks are then analyzed and decisions are made to determine how to respond to those risks (also see: risk treatment). Learn more about this process in our article on [ISMS Risk Assessment](risk-assessment.md).
+## Likelihood
 
-* **Risk Treatment**: The actions taken in response to a risk in an effort to modify the likelihood or impact. Learn more about this in our article on [ISMS Risk Assessment](risk-assessment.md).
+The chance of a risk happening. If the risk is your computer room flooding, you might look at your own history (has it flooded every year for five years?) and at government flood data. For cyber risks, industry trend data helps. Learn more in [ISMS Risk Assessment](risk-assessment.md).
 
-* **Transfer (risk)**: A decision has been made to shift the risk to another party. For example, a cyber insurance policy being taken out in response to the potential risk of a ransomware attack. Learn more about this in our article on [ISMS Risk Assessment](risk-assessment.md).
+## Measure
 
-While this list is relatively comprehensive and should cover almost all of the terms you will need to get through your day-to-day ISMS operations, let us know if there is one that we need to add to this ISMS list with definitions.
+What you use to check whether a control is effective. For example, the number of users each month who are caught by phishing, linked to a control that trains everyone to spot it. Zero is a sign the control may be working. "Measure" and "metric" are used interchangeably. See [Measures and Metrics](measures-and-metrics.md).
+
+## Metric
+
+See [Measure](#measure).
+
+## Mitigate (risk)
+
+You act to reduce the likelihood or consequence to an acceptable level. For the website defacement risk, you might run regular vulnerability scans and fix what they find, which leaves fewer holes for an attacker to use. Learn more in [ISMS Risk Assessment](risk-assessment.md).
+
+## Risk
+
+Anything that could go wrong and harm your organisation. Learn more in [ISMS Risk Assessment](risk-assessment.md).
+
+## Risk assessment
+
+The process of identifying risks, analysing them and deciding how to respond (see [Risk treatment](#risk-treatment)). Learn more in [ISMS Risk Assessment](risk-assessment.md).
+
+## Risk treatment
+
+What you do about a risk to change its likelihood or impact. Learn more in [ISMS Risk Assessment](risk-assessment.md).
+
+## Transfer (risk)
+
+You shift the risk to another party, such as by taking out cyber insurance to cover a ransomware attack. Learn more in [ISMS Risk Assessment](risk-assessment.md).
+
+Is a term missing? Let us know and we'll add it.

@@ -1,117 +1,71 @@
 # ISO 27001:2022 Transition Guide
 
-## Overview
+The transition from ISO 27001:2013 to ISO 27001:2022 closed on **31 October 2025**. Certificates issued against the 2013 version are no longer valid. Use this guide if you're moving an old ISMS to the current version, or if you learned the 2013 version and want to know what changed.
 
-ISO 27001:2022 was published in October 2022, replacing ISO 27001:2013. Organizations certified under the 2013 version have until **October 31, 2025** to transition to the new standard.
+## If you missed the deadline
 
-## Key Changes in ISO 27001:2022
+You can't rely on a 2013 certificate any more. Ask your certification body what it needs to certify you against the 2022 version, and expect something close to a new initial certification audit. The [steps below](#move-a-2013-isms-to-2022) get you ready for it.
 
-### Restructured Annex A Controls
+## What changed
 
-The most significant change is the reorganization of Annex A controls:
+The biggest change is to Annex A, the list of reference controls.
 
-**ISO 27001:2013:**
-- 14 control categories
-- 114 total controls
-- IT-focused organization
-
-**ISO 27001:2022:**
-- 4 control themes
-- 93 total controls  
-- Business-focused organization
-
-### New Four-Theme Structure
-
-**A.5 - Organizational Controls (37 controls)**
-- Policies, procedures, and governance
-- Risk management and business continuity
-- Supplier relationships and outsourcing
-- Information security in projects
-
-**A.6 - People Controls (8 controls)**
-- Human resources security
-- Awareness, training, and competence
-- Terms and conditions of employment
-- Disciplinary processes
-
-**A.7 - Physical Controls (14 controls)**
-- Secure areas and physical entry
-- Equipment protection and maintenance
-- Environmental controls
-- Asset disposal and handling
-
-**A.8 - Technical Controls (34 controls)**
-- Access control and authentication
-- Cryptography and data protection
-- Systems security and malware protection
-- Network security and monitoring
-
-## New Controls in 2022
-
-The 2022 version introduces 11 completely new controls addressing modern security challenges:
-
-- **A.5.7** - Threat intelligence
-- **A.5.23** - Information security for use of cloud services
-- **A.5.30** - ICT readiness for business continuity
-- **A.7.4** - Physical security monitoring
-- **A.8.9** - Configuration management
-- **A.8.10** - Information deletion
-- **A.8.11** - Data masking
-- **A.8.12** - Data leakage prevention
-- **A.8.16** - Monitoring activities
-- **A.8.23** - Web filtering
-- **A.8.28** - Secure coding
-
-## Transition Planning
-
-### Assessment Phase (Now - Q2 2024)
-
-1. **Gap Analysis**: Compare your current controls against the new 2022 structure
-2. **Control Mapping**: Map existing 2013 controls to the new 2022 framework
-3. **Risk Assessment**: Identify areas where new controls may be needed
-
-### Implementation Phase (Q3 2024 - Q1 2025)
-
-1. **Update Documentation**: Revise policies, procedures, and [Statement of Applicability](statement-of-applicability.md)
-2. **Implement New Controls**: Deploy the 11 new controls relevant to your organization
-3. **Training**: Educate staff on the new control structure and requirements
-
-### Certification Phase (Q2 2025 - October 2025)
-
-1. **Internal Audit**: Conduct [internal audits](internal-audit.md) against the 2022 standard
-2. **Management Review**: Hold [management review](management-review.md) meetings to assess readiness
-3. **External Audit**: Schedule transition audit with your certification body
-
-## Control Mapping Examples
-
-| ISO 27001:2013 | ISO 27001:2022 | Change Type |
+| | ISO 27001:2013 | ISO 27001:2022 |
 |---|---|---|
-| A.6.1.1 Information security roles and responsibilities | A.5.2 Information security roles and responsibilities | Renamed/Moved |
-| A.12.2.1 Controls against malware | A.8.7 Protection against malware | Renamed/Moved |
-| A.9.2.1 User registration and de-registration + A.9.2.6 Removal or adjustment of access rights | A.5.18 Access rights | Merged |
-| - | A.8.28 Secure coding | New control |
+| Grouping | 14 categories | 4 themes |
+| Controls | 114 | 93 |
 
-## Benefits of the 2022 Version
+| Theme | Controls | Covers, for example |
+|---|---|---|
+| A.5 Organisational | 37 | Policies, suppliers, incidents, continuity |
+| A.6 People | 8 | Screening, employment terms, awareness, disciplinary process |
+| A.7 Physical | 14 | Secure areas, equipment, storage media |
+| A.8 Technological | 34 | Access, malware, cryptography, networks, development |
 
-- **Clearer organization**: Four logical themes instead of 14 scattered domains
-- **Business alignment**: Less IT-centric, more business-focused language
-- **Modern threats**: New controls address cloud, data protection, and current cyber threats
-- **Simplified implementation**: Merged controls reduce duplication and complexity
+The count dropped mostly because controls were merged.
 
-## Common Transition Challenges
+The management system clauses (4 to 10) had smaller edits, including a new clause 6.3 on planning changes. An [amendment in 2024](https://webstore.iec.ch/publication/92579) also asks you to consider whether climate change is relevant to your ISMS (clauses 4.1 and 4.2).
 
-1. **Control mapping complexity**: Some 2013 controls have been split or merged
-2. **New control implementation**: Organizations may lack capabilities for new technical controls
-3. **Documentation overhaul**: Extensive updates to policies and procedures required
-4. **Staff training**: Teams need education on the new structure
-5. **Timeline pressure**: Limited time until the October 2025 deadline
+### The 11 new controls
 
-## Recommendations
+| Control | Name |
+|---|---|
+| A.5.7 | Threat intelligence |
+| A.5.23 | Information security for use of cloud services |
+| A.5.30 | ICT readiness for business continuity |
+| A.7.4 | Physical security monitoring |
+| A.8.9 | Configuration management |
+| A.8.10 | Information deletion |
+| A.8.11 | Data masking |
+| A.8.12 | Data leakage prevention |
+| A.8.16 | Monitoring activities |
+| A.8.23 | Web filtering |
+| A.8.28 | Secure coding |
 
-- **Start early**: Begin transition planning as soon as possible
-- **Focus on gaps**: Prioritize implementing the 11 new controls
-- **Use transition period**: Leverage the overlap period for gradual implementation
-- **Seek guidance**: Consider professional consultation for complex mappings
-- **Test thoroughly**: Conduct comprehensive testing before the final audit
+### Mapping examples
 
-Organizations that proactively plan their transition will find the 2022 standard provides a more logical, business-focused approach to information security management while addressing modern cybersecurity challenges.
+| ISO 27001:2013 | ISO 27001:2022 | Change |
+|---|---|---|
+| A.6.1.1 Information security roles and responsibilities | A.5.2 Information security roles and responsibilities | Moved |
+| A.12.2.1 Controls against malware | A.8.7 Protection against malware | Moved and renamed |
+| A.9.2.2 User access provisioning, A.9.2.5 Review of user access rights and A.9.2.6 Removal or adjustment of access rights | A.5.18 Access rights | Merged |
+| None | A.8.28 Secure coding | New |
+
+ISO 27002:2022 includes tables that map the old and new controls in both directions. You'll find it in [ISMS ISO Standards: summarised list](isms-iso-standards-summarised-list.md).
+
+## Move a 2013 ISMS to 2022
+
+1. Run a gap analysis of your current ISMS against the 2022 clauses and controls.
+2. Map each 2013 control you use to its 2022 equivalent.
+3. Revisit your [risk assessment](risk-assessment.md) to see whether the new controls treat any of your risks.
+4. Update your [Statement of Applicability](statement-of-applicability.md), policies and procedures.
+5. Implement the controls you've selected, and train the people who run them.
+6. Run an [internal audit](internal-audit.md) against the 2022 version.
+7. Hold a [management review](management-review.md) to confirm you're ready.
+8. Book the external audit with your certification body.
+
+## Where it gets tricky
+
+Merged controls are the usual trap. One 2022 control may replace several procedures and several pieces of evidence, so check that nothing falls through when you combine them. The new technical controls, such as data masking and data leakage prevention, may need tools or skills you don't have yet. Start your gap analysis there.
+
+The effort is worth it. Four themes are much easier to work with than 14 categories, and the new controls deal with things like cloud services that the 2013 list didn't name.

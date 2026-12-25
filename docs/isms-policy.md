@@ -1,88 +1,63 @@
 # ISMS Policy
 
-So what is an ISMS Policy? The Information Security Policy is one of the most fundamental requirements of ISO 27001:2022. Think of it as the foundation stone of your entire [Information Security Management System](what-is-an-isms.md) - without it, you simply cannot build an effective ISMS.
+The information security policy is one of the most fundamental requirements of ISO 27001:2022. It's the foundation stone of your [Information Security Management System](what-is-an-isms.md). Without it, you can't build an effective ISMS.
 
-## What does ISO 27001:2022 require?
+## What ISO 27001 requires
 
-Clause 5.2 of ISO 27001:2022 is very specific about what top management must establish. The information security policy must:
+Clause 5.2 says top management must establish an information security policy that:
 
-* Be appropriate to the purpose of the organization
-* Include information security objectives or provide the framework for setting them
-* Include a commitment to satisfy applicable requirements related to information security
-* Include a commitment to continual improvement of the ISMS
-* Be available as documented information
-* Be communicated within the organization
-* Be available to interested parties as appropriate
+* is appropriate to the purpose of the organisation
+* includes information security objectives, or provides the framework for setting them
+* includes a commitment to satisfy applicable requirements related to information security
+* includes a commitment to continual improvement of the ISMS
 
-Additionally, Annex A Control 5.1 requires that the policy be defined, approved by management, published, communicated to appropriate personnel, and reviewed at planned intervals.
+The policy must also be available as documented information, communicated within the organisation, and available to interested parties as appropriate.
 
-## Purpose of the ISMS Policy
+Annex A control 5.1 covers the information security policy and any topic-specific policies. They are to be defined, approved by management, published, communicated to and acknowledged by relevant people and interested parties, and reviewed at planned intervals or when something significant changes.
 
-The ISMS Policy serves several critical purposes:
+## What the policy does for you
 
-**Management Commitment**: It demonstrates that top management is committed to information security and provides visible leadership.
+It puts management's commitment in writing, and gives staff, customers and partners a clear statement of how you approach information security. It sets the frame for your security objectives, and the tone for your security culture.
 
-**Framework for Objectives**: The policy establishes the high-level framework within which specific security objectives can be set and measured.
+## What to include
 
-**Legal and Regulatory Compliance**: It shows the organization's commitment to meeting applicable legal, regulatory, and contractual requirements.
+| Section | Cover |
+|---------|-------|
+| Business context | Your business objectives, why your information matters, your appetite for risk |
+| Scope | Which parts of the organisation and which information are covered, and where the ISMS stops |
+| Commitments | Meeting legal and regulatory requirements, continual improvement, resources, regular review |
+| Responsibilities | What management does, what staff do, who is accountable |
+| Objectives | How you set them, and how they link to [risk assessment](risk-assessment.md) and controls |
 
-**Cultural Foundation**: The policy sets the tone for information security culture throughout the organization.
+## Writing and rolling it out
 
-**Stakeholder Communication**: It provides a clear statement to employees, customers, partners, and other stakeholders about the organization's approach to information security.
+### Start at the top
 
-## Key Elements to Include
+The CEO, or whoever holds that role, needs to visibly back the policy. If leadership doesn't, it will fail.
 
-When developing your ISMS Policy, ensure it addresses the following elements:
+### Keep it short
 
-### Business Context
-* Reference to your organization's business objectives
-* Acknowledgment of the importance of information assets
-* Alignment with organizational risk appetite
+I'd aim for two or three pages at most, so people will read it. Detailed procedures belong in their own documents.
 
-### Scope and Applicability
-* What parts of the organization are covered
-* Types of information assets protected
-* Boundaries of the ISMS
+### Make it yours
 
-### Commitments
-* Commitment to legal and regulatory compliance
-* Commitment to continual improvement
-* Commitment to providing adequate resources
-* Commitment to regular review and updates
+Don't copy someone else's policy. A generic template won't reflect your organisation, your industry or your risks.
 
-### Responsibilities
-* Management's role in information security
-* Employee responsibilities
-* Accountability structures
+### Write in plain language
 
-### Framework for Objectives
-* How security objectives will be established
-* Link to [risk assessment](risk-assessment.md) processes
-* Reference to control implementation
+Everyone in the organisation needs to understand it. This is a business document, so leave out the technical and legal jargon.
 
-## Tips for Implementation
+### Tell people about it
 
-### Start with Leadership
-The policy must come from the top. Ensure that your CEO or equivalent senior executive is visibly committed to the policy and champions its implementation throughout the organization.
+A policy that sits on a shelf is worthless. Plan how you'll communicate it: training, awareness campaigns and regular reminders. See [Training and Awareness](isms-training-awareness.md).
 
-### Keep it Concise
-While comprehensive, the policy should be concise enough that people will actually read it. Aim for 2-3 pages maximum. Detailed procedures belong in separate documents.
+### Review it
 
-### Make it Relevant
-Tailor the policy to your organization's specific context, industry, and risk profile. A generic template may not address your unique circumstances.
+Review it at least once a year, and whenever the business, the technology or the threats change significantly.
 
-### Use Clear Language
-Avoid technical jargon and legal language that employees won't understand. The policy should be accessible to everyone in the organization.
+## Sample policy
 
-### Regular Reviews
-Establish a schedule for policy review - typically annually or when significant changes occur in the business, technology, or threat landscape.
-
-### Communication Strategy
-Develop a plan for how you'll communicate the policy throughout the organization. Consider training sessions, awareness campaigns, and regular reminders.
-
-## Sample ISMS Policy
-
-Here's a high-level example of what an ISMS Policy might look like:
+Use this to see the shape of a policy, then write your own.
 
 ---
 
@@ -90,89 +65,74 @@ Here's a high-level example of what an ISMS Policy might look like:
 
 **ABC Corporation**
 
-**1. Policy Statement**
+**1. Policy statement**
 
-ABC Corporation recognizes that information is a critical business asset. We are committed to protecting the confidentiality, integrity, and availability of all information assets against internal and external threats, whether deliberate or accidental.
+ABC Corporation recognises that information is a critical business asset. We are committed to protecting the confidentiality, integrity and availability of all information assets against internal and external threats, whether deliberate or accidental.
 
 **2. Scope**
 
-This policy applies to all ABC Corporation employees, contractors, consultants, and third parties who have access to ABC Corporation information systems and data across all locations and business units.
+This policy applies to all ABC Corporation employees, contractors, consultants and third parties who have access to ABC Corporation information systems and data, across all locations and business units.
 
-**3. Our Commitments**
+**3. Our commitments**
 
 ABC Corporation commits to:
-* Comply with all applicable legal, regulatory, and contractual requirements related to information security
-* Implement appropriate technical and organizational measures to protect information assets
-* Provide adequate resources for information security management
-* Continually improve our information security management system
-* Regularly assess and treat information security risks
 
-**4. Management Responsibilities**
+* comply with all applicable legal, regulatory and contractual requirements related to information security
+* implement appropriate technical and organisational measures to protect information assets
+* provide adequate resources for information security management
+* continually improve our information security management system
+* regularly assess and treat information security risks
+
+**4. Management responsibilities**
 
 Senior management will:
-* Provide leadership and visible commitment to information security
-* Ensure adequate resources are allocated for information security activities
-* Review the effectiveness of our information security management system
-* Establish clear roles and responsibilities for information security
 
-**5. Employee Responsibilities**
+* provide leadership and visible commitment to information security
+* allocate adequate resources to information security activities
+* review the effectiveness of our information security management system
+* establish clear roles and responsibilities for information security
+
+**5. Employee responsibilities**
 
 All personnel must:
-* Comply with this policy and related procedures
-* Report security incidents and vulnerabilities promptly
-* Participate in information security awareness and training programs
-* Use information systems and data only for authorized purposes
 
-**6. Information Security Objectives**
+* comply with this policy and related procedures
+* report security incidents and vulnerabilities promptly
+* take part in information security awareness and training
+* use information systems and data only for authorised purposes
 
-We will establish and monitor specific, measurable information security objectives that support our business goals and address identified risks. These objectives will be reviewed annually and updated as necessary.
+**6. Information security objectives**
 
-**7. Risk Management**
+We will set and monitor specific, measurable information security objectives that support our business goals and address identified risks. These objectives will be reviewed annually and updated as necessary.
 
-ABC Corporation will systematically identify, assess, and treat information security risks through our formal [risk assessment](risk-assessment.md) process. Risk treatment decisions will be based on our risk appetite and business requirements.
+**7. Risk management**
 
-**8. Incident Management**
+ABC Corporation will identify, assess and treat information security risks through our formal [risk assessment](risk-assessment.md) process. Risk treatment decisions will be based on our risk appetite and business requirements.
 
-We maintain procedures for detecting, reporting, and responding to information security incidents. All incidents will be investigated, and lessons learned will be incorporated into our security improvements.
+**8. Incident management**
 
-**9. Compliance and Monitoring**
+We maintain procedures for detecting, reporting and responding to information security incidents. All incidents will be investigated, and the lessons learned will be used to improve our security.
 
-We will regularly monitor and measure the effectiveness of our information security controls through [internal audits](internal-audit.md), [management reviews](management-review.md), and other assessment activities.
+**9. Compliance and monitoring**
 
-**10. Policy Review**
+We will regularly monitor and measure the effectiveness of our information security controls through [internal audits](internal-audit.md), [management reviews](management-review.md) and other assessments.
 
-This policy will be reviewed annually or following significant changes to our business, technology, or threat environment. Updates will be communicated to all relevant stakeholders.
+**10. Policy review**
 
-**Approved by:** [CEO Name]  
+This policy will be reviewed annually, or after significant changes to our business, technology or threat environment. Updates will be communicated to all relevant stakeholders.
+
+**Approved by:** [CEO name]  
 **Date:** [Date]  
-**Next Review:** [Date]
+**Next review:** [Date]
 
 ---
 
-## Integration with Other ISMS Components
+## Connecting it to the rest of your ISMS
 
-Your ISMS Policy doesn't exist in isolation. It should connect with other key ISMS documents:
-
-* **Risk Assessment**: The policy should reference your approach to [risk assessment](risk-assessment.md) and risk treatment
-* **Statement of Applicability**: Your [Statement of Applicability](statement-of-applicability.md) should align with policy commitments
-* **Procedures**: Detailed procedures should support policy statements
-* **Training**: Your awareness and training programs should reinforce policy requirements
-* **Metrics**: Your [measures and metrics](measures-and-metrics.md) should track policy effectiveness
-
-## Common Pitfalls to Avoid
-
-**Generic Templates**: Don't simply copy someone else's policy. It must reflect your organization's specific context and needs.
-
-**Overly Technical**: The policy is a business document, not a technical specification. Keep it at an appropriate level for all stakeholders.
-
-**Lack of Management Commitment**: If leadership doesn't visibly support the policy, it will fail. Ensure genuine commitment from the top.
-
-**Poor Communication**: A policy that sits on a shelf is worthless. Develop a robust communication and awareness strategy.
-
-**Infrequent Updates**: Information security is dynamic. Regular reviews ensure the policy remains current and relevant.
-
-## Conclusion
-
-The ISMS Policy is the cornerstone of your information security management system. When done well, it provides clear direction, demonstrates management commitment, and establishes the foundation for all other security activities. Take the time to develop a policy that truly reflects your organization's commitment to protecting its information assets.
-
-Remember, the policy is just the beginning. Its real value comes from consistent implementation, regular communication, and continuous improvement based on changing business needs and threat landscapes.
+| Component | How it connects |
+|-----------|-----------------|
+| [Risk Assessment](risk-assessment.md) | The policy points to how you assess and treat risk |
+| [Statement of Applicability](statement-of-applicability.md) | The controls you select line up with the policy's commitments |
+| Procedures | They hold the detail behind each policy statement |
+| [Training and Awareness](isms-training-awareness.md) | Your program reinforces what the policy asks of people |
+| [Measures and Metrics](measures-and-metrics.md) | Your metrics show whether the policy is working |

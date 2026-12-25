@@ -1,40 +1,41 @@
-# ISMSOwner.com
+# isms.massyn.net
 
-![Build](https://github.com/massyn/ismsowner.com/actions/workflows/blank.yml/badge.svg)
+![Build](https://github.com/massyn/isms/actions/workflows/blank.yml/badge.svg)
 
-Welcome to **ISMSOwner.com**, a resource for improving your [Information Security Management System (ISMS)](what-is-an-isms.md).
+Free articles and tools to help you build or improve an [Information Security Management System (ISMS)](what-is-an-isms.md).
 
-Having an ISMS for your organization is important to validate that you have the appropriate structures in place to identify and effectively manage risks within your environment. Often, the very thought of creating an ISMS can seem rather daunting. However, it doesn’t need to be that way.
+An ISMS shows that your organisation has the right structures in place to identify and manage its information security risks. The thought of creating one can be daunting, but it doesn't need to be.
 
-Here you will find free ISMS knowledge articles, quizzes, and tools to help you get your ISMS on the path to success.
+## Where to start
 
-Start off by having a read through the **ISMS Knowledge Articles**.
+If you're new to this, read [What is an ISMS?](what-is-an-isms.md) first. Then pick the topic you need.
 
-* [What is an ISMS?](what-is-an-isms.md)
-* [ISMS Policy](isms-policy.md)
-* [Training and Awareness](isms-training-awareness.md)
-* [Inventory of Assets](inventory-of-assets.md)
-* [Risk Assessment](risk-assessment.md)
-* [Statement of Applicability](statement-of-applicability.md)
-* [Management Review](management-review.md)
-* [Internal Audit](internal-audit.md)
-* [Measures and Metrics](measures-and-metrics.md)
-* [Document Management](document-management.md)
-* [ISO 27001:2022 Transition Guide](iso27001-2022-transition.md)
-* [Summarised ISO Standard list](isms-iso-standards-summarised-list.md)
-* [What is the CIA?](what-is-the-cia-in-the-isms.md)
-* [List of ISMS definitions](isms-list-of-definitions.md)
+| Topic | What it helps you with |
+|-------|------------------------|
+| [What is an ISMS?](what-is-an-isms.md) | The basics: risks, controls, metrics and the cycle that ties them together |
+| [What is the CIA?](what-is-the-cia-in-the-isms.md) | Confidentiality, integrity and availability, with examples |
+| [ISMS Policy](isms-policy.md) | What the policy must contain, with a sample |
+| [Training and Awareness](isms-training-awareness.md) | Planning a program for your people |
+| [Inventory of Assets](inventory-of-assets.md) | Knowing what you need to protect |
+| [Risk Assessment](risk-assessment.md) | Identifying and treating risks |
+| [Statement of Applicability](statement-of-applicability.md) | Recording which controls apply, and why |
+| [Measures and Metrics](measures-and-metrics.md) | Checking that your controls work |
+| [Management Review](management-review.md) | Keeping leadership informed and deciding what changes |
+| [Internal Audit](internal-audit.md) | Testing your ISMS before someone else does |
+| [Document Management](document-management.md) | Looking after your ISMS documents |
+| [Cheat Sheet](cheat-sheet.md) | What to do weekly, monthly and yearly |
+| [ISO 27001:2022 Transition Guide](iso27001-2022-transition.md) | What changed from the 2013 version |
+| [ISMS ISO Standards: summarised list](isms-iso-standards-summarised-list.md) | The other standards related to an ISMS |
+| [List of ISMS definitions](isms-list-of-definitions.md) | Terms used across the site |
 
-## ISO 27001:2022 Updates
+## ISO 27001:2022
 
-This site has been updated to reflect the latest **ISO 27001:2022** standard, which replaced ISO 27001:2013. Key improvements include:
+The current version of the standard is ISO/IEC 27001:2022, which replaced ISO/IEC 27001:2013. It was amended in 2024 to have you consider whether climate change is relevant to your ISMS.
 
-* **Reorganized control structure**: 93 controls organized into 4 categories (Organizational, People, Physical, Technical) instead of the previous 14 categories with 114 controls
-* **New controls**: Including threat intelligence, cloud security, and secure coding requirements
-* **Modern threat landscape**: Updated guidance for current cybersecurity challenges including ransomware, supply chain attacks, and remote work security
+The biggest change from 2013 is in the Annex A controls. There are now 93 controls in four categories (Organisational, People, Physical and Technological), instead of 114 controls in 14 categories. The new controls include threat intelligence, the use of cloud services and secure coding.
 
-Organizations certified under ISO 27001:2013 must transition to the 2022 version by **October 31, 2025**.
+The transition period ended on 31 October 2025, so certificates against the 2013 version are no longer valid. If you're still working from 2013 material, start with the [transition guide](iso27001-2022-transition.md).
 
-## Contributing to **ISMSOwner.com**
+## Contributing
 
-All the code for the site is managed through [GitHub](https://github.com/massyn/ismsowner.com).  If you'd like to contribute to the site, simply [create a new branch](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/managing-branches), perform the necessary updates on the new branch, and create a pull request to the main branch.
+The code for this site is on [GitHub](https://github.com/massyn/isms). To contribute, [create a new branch](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/managing-branches), make your changes on it and open a pull request to the main branch.

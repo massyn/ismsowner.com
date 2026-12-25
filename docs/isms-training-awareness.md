@@ -1,293 +1,126 @@
 # ISMS Training and Awareness Program
 
-So what is an ISMS Training and Awareness Program? Think of it as the engine that drives your information security culture. You can have the best [ISMS policy](isms-policy.md) and [controls](statement-of-applicability.md) in the world, but if your people don't understand them or know how to apply them, your ISMS will fail. That's where training and awareness come in.
+You can have the best [ISMS policy](isms-policy.md) and [controls](statement-of-applicability.md) in the world, but if your people don't understand them or know how to apply them, your ISMS will fail. A training and awareness program is how you fix that.
 
-ISO 27001:2022 doesn't just suggest that you should train your people – it requires it. Without an effective training and awareness program, you're essentially asking people to follow rules they don't understand to protect assets they may not value.
+## What ISO 27001 requires
 
-## What does ISO 27001:2022 require?
+ISO 27001:2022 doesn't just suggest training. It requires competence and awareness.
 
-Clause 7.2 of ISO 27001:2022 is crystal clear about competence requirements. The organization must:
+| Requirement | What it asks for |
+|-------------|------------------|
+| Clause 7.2, competence | Work out what competence people need where their work affects security performance, make sure they have it through education, training or experience, act to close gaps and check that worked, and keep evidence |
+| Clause 7.3, awareness | People working under your control know the security policy, how they contribute to the ISMS, and what happens if they don't follow its requirements |
+| Annex A control 6.3 | Staff and relevant interested parties get awareness, education and training, plus regular updates on policies and procedures, as relevant to their job |
 
-* Determine the necessary competence of persons working under its control that affects information security performance
-* Ensure these persons are competent based on appropriate education, training, or experience
-* Take actions to acquire the necessary competence and evaluate the effectiveness of those actions
-* Retain appropriate documented information as evidence of competence
+## Awareness, training and education
 
-Additionally, Annex A Control 6.3 (Information security awareness, education and training) requires that all personnel receive appropriate awareness education and training, with regular updates on organizational policies and procedures.
+| Type | Purpose | Who it's for |
+|------|---------|--------------|
+| Awareness | The "what" and "why": security matters, and it affects you personally | Everyone |
+| Training | The "how": the skills to do your job securely and follow policy | Everyone, shaped by role |
+| Education | The theory and principles behind information security | Security people and those with specific security duties |
 
-## The Difference Between Awareness and Training
+## Why it matters
 
-Before diving into implementation, it's important to understand the distinction:
+People are your greatest asset and one of your biggest risks. Mimecast's summary of the Verizon 2026 Data Breach Investigations Report says [the human element was present in 62% of breaches](https://www.mimecast.com/blog/2026-verizon-dbir-findings/).
 
-**Awareness** is about making people conscious of information security issues. It's the "what" and "why" – helping people understand that information security matters and affects them personally.
+A good program reduces mistakes and incidents, builds a security-conscious culture, helps you meet compliance requirements and shows stakeholders you're taking due care.
 
-**Training** is about building specific skills and knowledge. It's the "how" – teaching people what they need to know to perform their job securely and follow organizational policies.
+## Work out your audiences
 
-**Education** goes deeper, providing the foundation and theory behind information security principles. This is typically more relevant for security professionals and those with specific security responsibilities.
+Not everyone needs the same training.
 
-## Why Training and Awareness Matter
+| Audience | Focus |
+|----------|-------|
+| All staff | Basic awareness and good habits |
+| IT staff | Technical controls and procedures |
+| Managers | Leadership responsibilities and incident response |
+| Security team | Advanced technical and regulatory knowledge |
+| Contractors and third parties | Their specific access and handling requirements |
 
-Your people are both your greatest asset and your biggest risk when it comes to information security. Consider these facts:
+Then look at risk. People with access to sensitive data or administrative privileges, people in customer-facing roles, remote workers and new starters may need more.
 
-* Human error is involved in approximately 95% of successful cyber attacks
-* Phishing remains one of the most effective attack vectors
-* Insider threats, whether malicious or accidental, can cause significant damage
-* Compliance failures often stem from lack of understanding rather than deliberate violations
+## Choose how to deliver it
 
-An effective training and awareness program helps you:
-- Reduce human error and security incidents
-- Build a security-conscious culture
-- Meet compliance requirements
-- Protect your organization's reputation
-- Demonstrate due diligence to stakeholders
+| Method | Good for | Watch out for |
+|--------|----------|---------------|
+| Face to face | Complex topics, discussion, building culture | Takes a lot of time and people |
+| E-learning | Large audiences, a consistent message, tracking completion, self-paced basics | Little room for discussion |
+| Simulations and exercises | Practising phishing recognition and incident response | Takes effort to design |
+| Microlearning (emails, apps, posters) | Reinforcing key messages | Too short for complex topics |
 
-## Building Your Program Framework
+## Set a schedule
 
-### Audience Analysis
+| When | What |
+|------|------|
+| New starters | Awareness in the first week, role training in the first month, a follow-up check within 90 days |
+| Every year | A refresher for all staff, updated for current threats, plus role updates |
+| After an event | Incidents, policy changes, new threats or major system changes |
+| Ongoing | Monthly tips, quarterly newsletters, simulated phishing, campaigns |
 
-Not everyone needs the same level of security training. Segment your audience based on:
+One way to spread the topics over a year:
 
-**Role-Based Requirements**:
-* General employees – Basic awareness and hygiene
-* IT staff – Technical security controls and procedures
-* Managers – Leadership responsibilities and incident response
-* Security team – Advanced technical and regulatory knowledge
-* Contractors and third parties – Specific access and handling requirements
-
-**Risk-Based Considerations**:
-* Access to sensitive data
-* Administrative privileges
-* Customer-facing roles
-* Remote workers
-* New employees
-
-### Content Areas to Cover
-
-Your program should address both universal topics and role-specific content:
+| Quarter | Theme | Topics |
+|---------|-------|--------|
+| Q1 | Foundations | Security policy, passwords and authentication, email and phishing |
+| Q2 | Data protection | Classification and handling, privacy law, secure sharing and storage |
+| Q3 | Threats | Social engineering, physical security and clean desk, mobile and remote work |
+| Q4 | Response and recovery | Spotting and reporting incidents, business continuity, end-of-year reminders |
 
-**Universal Topics**:
-* Information security [policy](isms-policy.md) and why it matters
-* Password security and multi-factor authentication
-* Email security and phishing recognition
-* Physical security (clean desk, visitor management)
-* Incident reporting procedures
-* Social media and personal device usage
-* Remote working security
-
-**Role-Specific Topics**:
-* Data handling and classification procedures
-* Access control management
-* Change management processes
-* [Risk assessment](risk-assessment.md) methodologies
-* Vendor management requirements
-* Regulatory compliance obligations
-
-## Implementation Strategies
-
-### Delivery Methods
-
-**Face-to-Face Training**:
-* Most effective for complex topics
-* Allows for questions and discussion
-* Good for team building and culture
-* Can be resource-intensive
-
-**E-Learning**:
-* Cost-effective for large audiences
-* Consistent message delivery
-* Can track completion and progress
-* Self-paced learning
-* Good for basic awareness topics
-
-**Simulations and Exercises**:
-* Hands-on learning experience
-* Tests real-world application
-* Particularly effective for phishing awareness
-* Incident response training
-
-**Microlearning**:
-* Short, focused content delivery
-* Easy to consume and remember
-* Can be delivered via email, apps, or posters
-* Good for reinforcing key messages
-
-### Training Schedule
-
-**New Employee Onboarding**:
-* Security awareness within first week
-* Role-specific training within first month
-* Follow-up assessment within 90 days
-
-**Annual Requirements**:
-* General awareness refresher for all staff
-* Updated content based on emerging threats
-* Role-specific updates as needed
-
-**Event-Driven Training**:
-* After security incidents
-* Following policy updates
-* When new threats emerge
-* Before major system changes
-
-**Ongoing Reinforcement**:
-* Monthly security tips
-* Quarterly newsletters
-* Simulated phishing exercises
-* Security awareness campaigns
-
-## Content Development Tips
-
-### Make It Relevant
-* Use real examples from your industry
-* Reference actual incidents (anonymized)
-* Explain the business impact of security failures
-* Connect security to personal protection
-
-### Keep It Engaging
-* Use storytelling and scenarios
-* Include interactive elements
-* Vary delivery methods
-* Make it conversational, not preachy
-
-### Make It Practical
-* Provide clear, actionable guidance
-* Include step-by-step procedures
-* Use screenshots and visual aids
-* Offer quick reference guides
-
-### Measure Understanding
-* Include knowledge checks
-* Use practical exercises
-* Test real-world application
-* Gather feedback for improvement
-
-## Sample Training Program Structure
-
-Here's an example framework for a comprehensive program:
-
-### Foundation Level (All Employees)
-**Duration**: 45-60 minutes annually
-**Topics**:
-* Company [information security policy](isms-policy.md)
-* Password security best practices
-* Email and phishing awareness
-* Physical security basics
-* Incident reporting procedures
-* Acceptable use guidelines
-
-### Intermediate Level (IT Staff, Managers)
-**Duration**: 2-3 hours annually
-**Topics**:
-* Advanced threat awareness
-* Data classification and handling
-* [Risk management](risk-assessment.md) principles
-* Vendor and third-party security
-* Leadership responsibilities
-* Business continuity planning
-
-### Advanced Level (Security Team, Key Personnel)
-**Duration**: 8+ hours annually
-**Topics**:
-* Regulatory compliance requirements
-* Incident response procedures
-* Forensics and investigation
-* [Internal audit](internal-audit.md) methodologies
-* Emerging threats and technologies
-* Security architecture principles
-
-## Measuring Effectiveness
-
-Your training program needs to demonstrate measurable results:
-
-### Quantitative Metrics
-* Training completion rates
-* Assessment scores
-* Phishing simulation click rates
-* Incident reporting frequency
-* Time to complete mandatory training
-
-### Qualitative Indicators
-* Employee feedback and surveys
-* Observed behavior changes
-* Security culture assessments
-* Management feedback
-* Audit findings related to competence
-
-### Continuous Improvement
-* Regular content updates based on threat landscape
-* Feedback incorporation and program refinement
-* Technology platform evaluations
-* Benchmark comparisons with industry standards
-
-## Common Implementation Challenges
-
-**Resource Constraints**: Start small with high-impact topics and gradually expand. Use existing platforms and tools where possible.
-
-**Employee Resistance**: Make training relevant and engaging. Explain the "why" behind requirements and connect to personal benefits.
-
-**Content Currency**: Establish regular review cycles and assign ownership for content updates. Subscribe to threat intelligence feeds.
-
-**Measurement Difficulties**: Start with simple metrics and build sophistication over time. Focus on behavior change, not just completion rates.
-
-**Management Support**: Demonstrate business value and risk reduction. Use metrics that resonate with business leaders.
-
-## Integration with ISMS Components
-
-Your training program doesn't exist in isolation. Connect it with:
-
-* **[Risk Assessment](risk-assessment.md)**: Train on risks specific to roles and responsibilities
-* **[Incident Response](internal-audit.md)**: Ensure people know how to recognize and report incidents
-* **[Document Management](document-management.md)**: Train on procedures for accessing and using ISMS documentation
-* **[Management Review](management-review.md)**: Report training effectiveness and improvements needed
-
-## Sample Training Topics by Quarter
-
-**Q1 - Foundation Building**:
-* Information security policy overview
-* Password security and authentication
-* Email security and phishing awareness
-
-**Q2 - Data Protection**:
-* Data classification and handling
-* Privacy and data protection regulations
-* Secure file sharing and storage
-
-**Q3 - Threat Awareness**:
-* Social engineering and manipulation tactics
-* Physical security and clean desk policies
-* Mobile device and remote work security
-
-**Q4 - Response and Recovery**:
-* Incident recognition and reporting
-* Business continuity awareness
-* Year-end security reminders
-
-## Technology Tools and Platforms
-
-Consider these types of tools to support your program:
-
-**Learning Management Systems (LMS)**:
-* Track completion and progress
-* Deliver consistent content
-* Generate compliance reports
-* Manage certifications and renewals
-
-**Phishing Simulation Platforms**:
-* Test employee susceptibility
-* Provide immediate feedback
-* Track improvement over time
-* Deliver just-in-time training
-
-**Awareness Campaign Tools**:
-* Email templates and automation
-* Poster and digital signage content
-* Quiz and survey capabilities
-* Analytics and reporting
-
-## Conclusion
-
-An effective ISMS training and awareness program is not a one-time event but an ongoing journey. It requires thoughtful planning, engaging content, appropriate delivery methods, and continuous measurement and improvement.
-
-Remember, the goal isn't just to check a compliance box – it's to build a security-conscious culture where every person understands their role in protecting the organization's information assets. When done well, your training program becomes a powerful tool for [risk reduction](risk-assessment.md) and a key component of your overall ISMS effectiveness.
-
-The investment you make in your people's security knowledge and awareness will pay dividends in reduced incidents, improved compliance, and a stronger security posture overall. Start where you are, use what you have, and build from there. Your ISMS – and your organization – will be stronger for it.
+## Decide what to cover
+
+Here's an example structure. Adjust the time and topics to suit your organisation.
+
+| Level | Audience | Time per year | Topics |
+|-------|----------|---------------|--------|
+| Foundation | All staff | 45 to 60 minutes | [Security policy](isms-policy.md), passwords and multi-factor authentication, email and phishing, physical security and visitors, incident reporting, acceptable use, social media, personal devices, remote work |
+| Intermediate | IT staff and managers | 2 to 3 hours | Advanced threats, data classification and handling, [risk management](risk-assessment.md), vendor and third-party security, leadership duties, business continuity |
+| Advanced | Security team and key people | 8 hours or more | Regulatory obligations, incident response, forensics, [internal audit](internal-audit.md), emerging threats and technology, security architecture |
+
+Role-specific training can also cover access control, change management and vendor requirements.
+
+## Make the content stick
+
+* Use real examples from your industry, with incidents anonymised.
+* Explain what a failure costs the business, and how the same habits protect people at home.
+* Tell stories, use scenarios and mix up the format. Be conversational, not preachy.
+* Give clear steps, screenshots and quick reference guides.
+* Check understanding with short quizzes and practical exercises, and ask for feedback.
+
+## Measure whether it works
+
+| Numbers | Other signs |
+|---------|-------------|
+| Completion rates and time taken to complete | Staff feedback and surveys |
+| Assessment scores | Changes in behaviour you can see |
+| Phishing simulation click rates | Security culture assessments |
+| Incidents reported | Management feedback and audit findings on competence |
+
+Start with simple measures and build from there. Change in behaviour matters more than completion rates. A rise in reported incidents can be good news, because it may mean people are now speaking up.
+
+## Tools that help
+
+| Tool | What it does |
+|------|--------------|
+| Learning management system | Delivers content, tracks completion and renewals, produces compliance reports |
+| Phishing simulation platform | Tests staff, gives instant feedback and training, tracks improvement |
+| Awareness campaign tools | Email templates, posters and signage, quizzes, surveys and reporting |
+
+Use what you already have where you can.
+
+## Common problems
+
+| Problem | What to do |
+|---------|------------|
+| Not enough time or money | Start small with the topics that matter most, then grow |
+| Staff push back | Make it relevant and explain why |
+| Content goes stale | Give it an owner and a review cycle, and follow threat intelligence |
+| Hard to measure | Begin with a few simple metrics |
+| Weak management support | Show the reduction in risk, using measures leaders care about |
+
+## Connecting it to the rest of your ISMS
+
+* [Risk Assessment](risk-assessment.md): train people on the risks that come with their role.
+* [Internal Audit](internal-audit.md): check that people know how to recognise and report incidents.
+* [Document Management](document-management.md): show people how to find and use ISMS documents.
+* [Management Review](management-review.md): report how effective the training is and what needs to improve.
