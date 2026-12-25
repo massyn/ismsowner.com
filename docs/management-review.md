@@ -1,40 +1,65 @@
 # Management Review
 
-Section 9.3 is entirely dedicated to a management review, and without a doubt, having an entire chapter dedicated to one topic explains how important this is.  So what is a management review?
+Clause 9.3 of ISO 27001 is dedicated to management review, which tells you how important it is. The standard puts it this way:
 
-> Top management shall review the organization’s information security management system at planned intervals to ensure its continuing suitability, adequacy and effectiveness.
+> Top management shall review the organization's information security management system at planned intervals to ensure its continuing suitability, adequacy and effectiveness.
 
-That's a bit of a mouthful, so let's break it down.  A management review, is essentially a regularly occurring meeting, where all key stakeholders of the ISMS come together to discuss the overall ISMS, assess if things are going the way it should, and determine if there is any actions to be taken to improve the quality of the ISMS.
+That's a bit of a mouthful. A management review is a regular meeting where the key stakeholders of the ISMS get together to discuss how it's going, decide whether things are working the way they should, and agree actions to improve it.
 
-9.3 goes even further.  They even provide you a template of what apperas to be an agenda.  There's not really much more to it - follow the items, send out the meeting invites, and talk about the agenda items.
+Clause 9.3 goes further and gives you what looks a lot like an agenda. There's not much more to it: send the meeting invites and work through the items. OK, I know that sounds a bit simplistic, so let's go through them.
 
-Ok - I know that sounds a bit simplistic.  Let's break it down.
+## Sample agenda
 
-## Sample Agenda
-* Actions from previous meetings
-* Changes to internal or external issues influencing the ISMS
-* Feedback on Security Performance
-    * Non-conformity and corrective actions
-    * Security metrics
+1. Actions from previous reviews
+2. Changes to internal or external issues affecting the ISMS
+3. Changes to the needs and expectations of interested parties
+4. Feedback on security performance
+    * Non-conformities and corrective actions
+    * Monitoring and measurement results
     * Audit results
-    * Fullfulment of security objectives
-* Feedback from interested parties
-* Results from risk assessment and risk treatment plans
-* Opportunities for continuous improvement
+    * Progress against security objectives
+5. Feedback from interested parties
+6. Risk assessment results and the status of the risk treatment plan
+7. Opportunities for continual improvement
 
-## What does it mean?
-* **Actions from previous meetings** is a way to hold each other accountable.  Issues may have been raised in the previous meeting, where a commitment was made to resolve or remediate a particular issue.  This way, you can ensure that the individual who raised their hand to resolve a particular issue, has in fact done so.  In the event where the action was not done, you are in a position to escalate the action, or reallocate it to someone else.
-* **Changes to internal or external issues influencing the ISMS** could indicate changes, either internally to the organisation, be it a structural change, change in company ownership, etc., anything either within, or external to the organganisation that may have an impact to the ISMS.  Take for example, if your company decides to buy another company.  The new company will bring with it a vast IT infrastructure that may be incompatibile with your own environment.  Those additional risks will need to be factored into your ISMS.  What if a competitor brings out a revolutionary new product that could siginficantly alter the way how you operate - these factors will all need to be considered during the management review.
-* **Feedback on Security Performance** is having data to back-up what we claim.  From the previous meetings, we may have identified some non-conformities (gaps in how a control is being operated), and now we can present on how we're tracking against resolving those issues.  You may also have [security metrics](measures-and-metrics.md), that can explain how well your ISMS is operating, and if there are any trends that are not receiving the desired result, actions can be taken to investigate and resolve the gaps.
-* **Feedback from interested parties** will indicate any relevant feedback you may have received from key stakeholders.  This might include comments from clients related to any concernes they may have in relation to the security of their solutions, or feedback from senior management on new acquisitions, and how it may impact their security posture of the organisation.  In some scenarios, you could also reach out with a survey to key stakeholders to provide you with feedback on the performance of your ISMS.  Any feedback is good feedback.
-* **Results from risk assessment and risk treatment plans** will allow you to review the current risk assessment, and track if any of the risk treatment plans require attention.  Some risk treatment plans may require a significant investment of time and effort, and this is a good opportunity to ensure the right levels within the organisation is aware of the gaps, and are providing sufficient commitment to resolve the issues.
-* **Opportunities for continuous improvement** is a cornerstone of the ISMS.  Any gaps, issue or non-conformity that has been identified must become an opportunity for improvement.  Having an issue is ok, as long as you are taking the necessary actions to resolve that issue.  This is an opportunity to demonstrate what you've done about it.
+## What each item means
 
-## Frequency of the meeting
+### Actions from previous reviews
 
-ISO27001 states the meeting must occur at _planned intervals_, but that's a bit too vague.  As a general piece of advice, we would recommend having at least a monthly meeting.  There are some situations where organisations choose to have a quarterly meeting instead of a monthly.  I'm not a huge fan of reducing the frequency of the management review meetings.  As long as your organisation has other forums where security metrics and controls are tracked more frequently, you should be successful with less frequent management review meeting.
+This is how you hold each other to account. Someone who put their hand up to fix an issue last time should have done it. If they haven't, you can escalate the action or give it to someone else.
 
-If in doubt, stick to a monthly meeting.
+### Changes to issues affecting the ISMS
 
-## Record keeping
-Lastly, 9.3 is also quite clear that _documented information as evidence_ is to be retained.  After every management review, you need to ensure that the meeting minutes are documented, and distributed to all participants, and of course that you retain a copy of the evidence.  You will be asked to produce this during your annual recertification process.  Revisit the section on [Document Management](document-management.md) if you need a refresher on the processes.
+Anything inside or outside the organisation that may affect the ISMS, such as a restructure or a change of ownership. Say your company buys another one. The new company brings a large IT estate that may be incompatible with yours, and those risks need to go into your ISMS. Or a competitor releases a revolutionary product that could change the way you operate.
+
+### Changes to what interested parties need
+
+A customer adds security requirements to a contract, or a regulator changes a rule. If it affects what people expect of your ISMS, talk about it here.
+
+### Feedback on security performance
+
+This is the data that backs up what you claim. You may have non-conformities (gaps in how a control is operated) from earlier, and now you can show how you're tracking against them. Your [security metrics](measures-and-metrics.md) show how well the ISMS is operating. Where a trend is heading the wrong way, agree actions to find out why and fix it.
+
+### Feedback from interested parties
+
+This is what key stakeholders are telling you: a client with concerns about the security of their solution, or senior management asking how a new acquisition will affect your security. You could also survey stakeholders on how the ISMS is performing. Any feedback is good feedback.
+
+### Risk assessment and treatment
+
+Review the current risk assessment and check whether any treatment plans need attention. Some take a lot of time and effort, so this is a good chance to make sure the right levels of the organisation know about the gaps and are committed to closing them.
+
+### Continual improvement
+
+This is a cornerstone of the ISMS. Every gap, issue or non-conformity should become an opportunity to improve. Having an issue is OK, as long as you're doing something about it, and here you can show what you've done.
+
+## How often to meet
+
+ISO 27001 says the review must happen at _planned intervals_, which is a bit vague. My advice is to meet monthly. Some organisations meet quarterly, and I'm not a huge fan of reducing the frequency. If you have other forums that track security metrics and controls more often, you should be fine with less frequent reviews.
+
+If in doubt, stick to monthly.
+
+## Keep a record
+
+Clause 9.3 is also clear that you must keep documented information as evidence of the results. The results should include your decisions on improvements and any changes the ISMS needs.
+
+After every review, write up the minutes, send them to all participants and keep a copy. Your external auditors will ask for them. See [Document Management](document-management.md) if you need a refresher.

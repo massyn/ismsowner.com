@@ -4,14 +4,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a static documentation website for ISMSOwner.com, built with MkDocs and deployed to AWS S3. The site provides educational resources about Information Security Management Systems (ISMS), including knowledge articles, tools, and guidance for implementing ISMS in organizations.
+This is a static documentation website for isms.massyn.net, built with MkDocs and deployed to GitHub Pages. The site provides educational resources about Information Security Management Systems (ISMS), including knowledge articles, tools, and guidance for implementing ISMS in organizations.
 
 ## Architecture
 
 - **Static Site Generator**: MkDocs with custom Cinder theme
 - **Content**: Markdown files in `/docs/` directory
 - **Theme**: Custom theme in `/cinder/` directory (based on Bootstrap)
-- **Deployment**: Automated via GitHub Actions to AWS S3
+- **Deployment**: Automated via GitHub Actions to GitHub Pages
 - **Site Structure**: 
   - Main content pages in `/docs/`
   - Custom theme templates in `/cinder/`
@@ -31,7 +31,7 @@ mkdocs serve -f mkdocs.yml
 
 ### Install dependencies
 ```bash
-python -m pip install mkdocs mkdocs-video mkdocs-mermaid2-plugin mkdocs-cluster mkdocs-bootstrap4 mkdocs-bootswatch
+python -m pip install mkdocs mkdocs-video mkdocs-mermaid2-plugin
 ```
 
 ## Content Structure
@@ -52,9 +52,9 @@ python -m pip install mkdocs mkdocs-video mkdocs-mermaid2-plugin mkdocs-cluster 
 ## Deployment
 
 - **CI/CD**: GitHub Actions workflow in `.github/workflows/blank.yml`
-- **Target**: AWS S3 bucket `www.ismsowner.com`
+- **Target**: GitHub Pages at `isms.massyn.net` (custom domain set in the repository's Pages settings)
 - **Trigger**: Pushes to main branch
-- **Process**: Build with MkDocs, sync to S3
+- **Process**: Build with MkDocs, deploy with `actions/deploy-pages`
 
 ## Key Files
 

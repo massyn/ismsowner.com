@@ -1,89 +1,92 @@
 # Introduction to ISMS Risk Assessments
 
-At the heart of the Information Security Management System is your risk assessment. When done right, the ISMS risk assessment will provide you with a valuable source of information to help you with prioritization and decision making. When there is too much going on and you as an organization are overwhelmed with issues, your risk assessment will help guide where you need to focus your effort.
+The risk assessment is at the heart of your Information Security Management System (ISMS). Done well, it helps you set priorities and make decisions. When there is too much going on and your organisation is overwhelmed with issues, it shows you where to focus.
 
-If you're interested in learning more about risk management in general, take a look at ISO 31000. In this article, we'll give you a practical breakdown on how you can perform an ISMS risk assessment.
+This guide is for whoever has to run that assessment. It walks through a practical way to do it, from scope to control monitoring. For risk management in general, have a look at ISO 31000.
 
-## How will an ISMS risk assessment work?
+## Run it as a workshop
 
-The most effective way to run an ISMS risk assessment is to facilitate a risk management workshop within your organization. Depending on the size and complexity of your organization, you could perform this over one or several days. Book a meeting room, organize lunch, invite your stakeholders, and get plenty of Post-it notes and pens. An ISMS risk workshop should be interactive.
+The most effective way to run an ISMS risk assessment is to facilitate a risk workshop. Depending on the size and complexity of your organisation, it could take one day or several. Book a meeting room, organise lunch, invite your stakeholders, and get plenty of Post-it notes and pens. The workshop should be interactive.
 
-In scenarios where it isn't possible to meet in person, you could opt to conduct it online using your preferred video conferencing platform such as Zoom, Cisco Webex, or Microsoft Teams to achieve similar results.
+If you can't meet in person, run it online over Zoom, Cisco Webex, Microsoft Teams or whatever you already use.
 
-## What is your ISMS risk assessment scope?
+## Settle the scope first
 
-By the time you start thinking about doing an ISMS risk assessment, you should already have thought about your scope. An ISMS by its very nature must have a scope that defines the boundaries of where you will focus your efforts. For example, if your ISMS is focused on your call center operations, then there is no point in performing a risk assessment against your accounting department.
+By the time you're thinking about a risk assessment, you should already have thought about your scope. An ISMS must have a scope that defines the boundaries of where you focus your effort. If your ISMS covers your call centre operations, there is no point assessing risks for the accounting department.
 
-When in doubt, ask. Involve your senior stakeholders (CEO, CFO, CIO, CISO) and clarify what the boundaries of your ISMS and your risk assessment should be. In many cases, this should be obvious within the scope of the operation you are delivering.
+When in doubt, ask. Involve your senior stakeholders (CEO, CFO, CIO, CISO) and agree the boundaries of the ISMS and the risk assessment. Often it's obvious from the operation you are delivering.
 
-In the example of the call center operations, the ISMS scope may be limited to a single call center building, with 100 employees and the solutions that they use and rely upon.
+For the call centre, the scope may be a single call centre building, its 100 employees, and the solutions they use and rely on.
 
-## Who is involved in an ISMS risk assessment?
+## Invite the right people
 
-Identify the key stakeholders you need involved in the ISMS risk assessment. Who are they? Since the Information Security Management System may primarily be operated by the IT team, you might assume the IT team should be involved. You'd be right, but only partly.
+Because the ISMS may be run mainly by the IT team, you might assume the IT team is who you need. You'd be right, but only partly.
 
-While the IT department may be the key executors of the IT operations, they are not the ultimate owners of the risk. ISMS risks are inherently owned by the business, since it is their systems that may potentially be impacted.
+IT may carry out the IT operations, but they don't own the risk. ISMS risks are owned by the business, because it's the business's systems that may be affected. The IT team looks at the technical side of a solution and doesn't always see the impact it has.
 
-While the IT team may be looking at the technical side of a solution, they don't always see or appreciate the impact a particular solution can have on the risk assessment.
+How well placed is an IT team to understand what happens if a taxation solution is unavailable for two days? They may know that Finance can't lodge tax information with the government, but what does that really mean? Are there financial penalties if the deadline is missed? Most IT people would have no clue, because it's not their area. Your Finance and Legal teams can answer that.
 
-How well-placed is an IT team to fully understand the impact if a taxation solution is unavailable for two days? An IT team may know that the Finance team will be unable to lodge taxation information with the government, as that is what the taxation solution is used for, but what does that really mean? Are there financial penalties for the business if that deadline is missed? Most IT team members would have no clue; it's not their area of expertise. But you can be sure that your Finance and Legal teams would be able to provide some input on this topic.
+Make sure you invite people who can speak to the consequences of a risk occurring.
 
-Be sure to involve the necessary stakeholders that can provide input on the consequences of a particular risk occurring.
+## The workshop
 
-## Performing an ISMS risk assessment workshop
+The big day has arrived. Your stakeholders are seated around an oversized meeting room table with a stack of brightly coloured Post-it notes and a pen in front of each of them. A pot of fresh coffee sits off to the side (only a strong suggestion, coffee is not mandated by ISO 27001... yet).
 
-The big day has arrived. Your stakeholders are seated around an oversized meeting room table. A neat stack of brightly colored Post-it notes and a pen sits in front of each attendee. A pot of freshly brewed coffee sits off to the side (only a strong suggestion; coffee is not mandated by ISO 27001... yet).
+Open with an introduction that gets everyone on the same page. Explain the outcome you're after and encourage people to take part, because every stakeholder brings a different view of risk.
 
-You kick off your ISMS risk assessment workshop by giving an introduction and getting everyone on the same page. You explain what the expected outcome of the workshop is and strongly encourage their participation, as all stakeholders bring different inputs and viewpoints to risk.
+### Identify the risks
 
-### ISMS Risk Identification
+Ask participants to write down on Post-it notes what they think could go wrong. Each note should have:
 
-Using the Post-it notes, ask the participants to start writing down what they think could go wrong. On the Post-it note, they should capture the following information:
+* Their name (in case you need to clarify what they wrote)
+* What could go wrong
+* What the consequence would be
 
-* Their name (in case you need to clarify what they wrote down)
-* What could go wrong?
-* What would be the consequence?
+Ask for three to six notes each. It isn't a hard rule, and more or fewer is fine. The point is to start finding the kinds of issues your organisation might face.
 
-Encourage each person to write between 3 to 6 Post-it notes. There is no hard rule on this, and stress to your stakeholders that there are no wrong answers either. If you get more or fewer, that's okay. The important takeaway is to start identifying what kind of issues might occur within your organization.
+There are no wrong answers when it comes to risk. If there is the slightest chance of something happening, write it down. And don't accept "That will never happen to us". It just hasn't happened yet.
 
-* There is no such thing as an incorrect answer when it comes to risk. If there is the slightest chance of something occurring, write it down.
-* Don't say "That will never happen to us" – it just hasn't happened yet! Write that risk down.
+### Analyse the risks
 
-### ISMS Risk Analysis
+Pin the notes on a board. You'll soon see similar themes, so group them together. Malware on your servers and malware on your printers are the same risk affecting different assets.
 
-With the Post-it notes completed, start pinning them on a board. Very soon you'll notice similarly themed risks appearing. Start grouping them together. For example, you may have a risk of malware infections appearing on servers, and you also have a risk of malware on your printers. From a risk point of view, they will be the same risk, impacting multiple assets – group them together.
+While grouping, watch out for control failures dressed up as risks. Say you run a backup solution for your servers, and the team raises the risk that if the backup fails, you can't restore. It looks valid, but it isn't. The risk is loss of data due to hardware failure, and the backup is the control. A backup that stopped working is a control failure. As the facilitator, it's your job to coach people on the difference.
 
-When grouping the risks together, keep an eye out for control failures. Let's assume you are running a backup solution for your server environment. The team is identifying a risk that, should the backup solution fail, they would be unable to perform a restore. On face value, this looks like a valid risk, but in reality, it is not. The risk in this scenario is the loss of data due to hardware failure, and a backup is the control. The fact that a backup stopped working and couldn't be restored is not a risk per se, but rather a control failure. As the risk facilitator, it will be your job to coach the participants in understanding the difference between a risk and a control failure.
+You should end up with a list of risks drawn from the notes.
 
-You should end up with a list of risks driven by the input from the Post-it notes.
+### Evaluate the consequences
 
-### ISMS Risk Evaluation
+By now you have a board full of Post-it notes (half of them slowly peeling off and falling on the floor, as Post-it notes always seem to). You should have a good sense of where the issues are. Next, work out how bad each one is.
 
-Now that you have a board full of Post-it notes (and half of them are slowly starting to peel off and fall on the ground, as Post-it notes always seem to for some reason), you should have a good sense of where the issues are. The next step is to start evaluating how bad things are – their criticality. We start by expanding the risks to consider the **consequence**. The consequence is the impact the risk would have if it were to occur. When thinking about consequences, keep in mind the CIA Triad (confidentiality, integrity, availability).
+The consequence is the impact the risk would have if it happened. Keep the [CIA triad](what-is-the-cia-in-the-isms.md) (confidentiality, integrity, availability) in mind, and ask: without any controls, how bad would this be? A simple three-point scale works. Add more levels if three isn't enough.
 
-Without any controls, if this risk were to occur, how bad would it be? Using a simplistic consequence scale, decide if the impact would be 1 (Insignificant), 2 (Moderate), or 3 (Catastrophic). Feel free to expand the scale if you believe 3 levels are not enough.
+| Score | Consequence | Meaning |
+|--|--|--|
+| 1 | Insignificant | The impact is so low that the organisation could tolerate it |
+| 2 | Moderate | Some financial or operational impact on the organisation |
+| 3 | Catastrophic | Significant damage, large financial losses, loss of life, extended system downtime or severe harm to reputation |
 
-* **Insignificant **– The risk would have such a low impact that it could potentially be tolerated by the organization.
-* **Moderate **– The risk would have some impact to the organization, either financially or operationally.
-* **Catastrophic **– A catastrophic impact that would cause significant damage to the organization, large financial losses, loss of human life, extended downtime of systems or a risk that could severely affect the reputation of the organization.
+Once every risk has a consequence, calibrate. Look at all the risks side by side and let the team challenge each other, respectfully. A single solution being unavailable stops looking catastrophic when it sits next to a risk that could cost an employee their life.
 
-Once you start having all your risks documented, with their consequences listed, now would be a good time to perform a calibration. Calibration allows the team to look at all the risks holistically, and determine if one catastrophic risk is really as important as another. It allows different team members to challenge each other respectfully and ensure the right consequence has been picked for each of the risks. A risk resulting in a single solution being unavailable suddenly doesn't look so catastrophic when it sits next to a risk resulting in the loss of life of an employee.
+### Rate the likelihood
 
-Once we are done with the consequences, we move on to likelihood. Consider everything we know, all the controls we have in place to manage those risks, how likely is it that the risk will occur?
+Now consider everything you know, including the controls you already have. How likely is each risk?
 
-Remember at this point that some risks just don't have highly effective controls that can be put in place to significantly lower the likelihood. Just because you identify that the likelihood of an event is "3 (Likely)" doesn't mean that your organization is failing.
+| Score | Likelihood | Meaning |
+|--|--|--|
+| 1 | Unlikely | Your controls are highly effective, and the risk will likely not occur |
+| 2 | Probable | Your controls need some improvement, or aren't fully effective |
+| 3 | Likely | Your controls aren't effective at all, and the risk may be imminent |
 
-*   1 (Unlikely) – Where you believe your controls are highly effective and sufficient to reduce the risk so that it will likely not occur.
-*   2 (Probable) – Where you believe your controls may need some improvement, or they are not entirely effective in reducing the risk to the level where it is unlikely to occur.
-*   3 (Likely) – Where you believe your controls are not effective at all, and that the realization of the risk may be imminent.
+Be brutally honest with these ratings. Again, widen the scale if you need to.
 
-In order to truly understand your organization's risks, it is important to be brutally honest when assigning these ratings.
+Some risks don't have controls that can lower the likelihood much. A rating of 3 doesn't mean your organisation is failing.
 
-Again – feel free to expand the scale if you believe 3 is not sufficient.
+### Build the risk register and heat map
 
-### ISMS Risk Register and heat map
+Start your risk register with the free [Risk Register](Risk-Register.xlsx) template, or create your own. Once it's filled in, you get a heat map showing how many risks fall into each category.
 
-Using the attached free ISMS [Risk Register](Risk-Register.xlsx) template (or you can create your own), you can start building your ISMS risk register. Once it is complete, you will be able to see a risk heat map. The risk heat map is a representation of the number of risks falling into each category.
+This is how consequence and likelihood combine into a rating:
 
 ||**Insignificant**|**Moderate**|**Catastrophic**|
 |--|--|--|--|
@@ -91,90 +94,83 @@ Using the attached free ISMS [Risk Register](Risk-Register.xlsx) template (or yo
 |**Probable**|Low|High|High|
 |**Unlikely**|Low|Low|Medium|
 
-## Who will own the ISMS risk?
+## Give every risk an owner
 
-The ISMS risk owner is the person who will decide on the ISMS risk treatment. They are ultimately responsible for the risk. If you're unable to decide on who the risk owner should be, ask yourself who would be the individual that would be called into the CEO's office if this risk were to occur – that's the name you pick.
+The risk owner is accountable for the risk and decides how to treat it. If you can't work out who that is, ask who would be called into the CEO's office if the risk happened. That's your name.
 
-Now before you simply choose the Head of IT as the risk owner for all risks, do consider that the Head of IT may not be responsible for the execution of the controls (for example the backups of any of the servers). The IT Head has most likely delegated that responsibility to one of the server administrators. Similarly, there are individuals throughout the organization that have different responsibilities, and as a result would also end up being risk owners for different risks within the Information Security Management System.
+Don't make the Head of IT the owner of everything. They may not be the one running the controls, such as server backups, which they have probably delegated to a server administrator. People across the organisation have different responsibilities, so they will own different risks.
 
-## ISMS risk decision
+ISO 27001 also expects the risk owners to approve the risk treatment plan and accept the residual risk.
 
-Some risks may be so insignificant that as an organization you may decide to simply "Accept" the risk. Accepting the risk effectively means that you will not implement any controls to reduce the likelihood of the risk to occur. Your organization are accepting that they will just deal with the consequences if the risk eventuates.
+## Decide what to do about each risk
 
-Where a control will be implemented to reduce the likelihood of a risk eventuating, you would choose to "Mitigate" the risk.
+Some risks are so insignificant that you may decide to accept them. You won't add controls to reduce the likelihood, and you'll deal with the consequences if it happens.
 
-## ISMS risk treatment
+Where you add a control to reduce the risk, you are choosing to mitigate it. You can also avoid a risk (stop doing the risky thing) or share it (through insurance or a supplier, for example).
 
-Now that your ISMS risk register is complete, and you know where your different risks are, what are you going to do about managing them?
+## Treat the risks
 
-In most cases, you would already be doing something about it – almost all organizations already have some types of controls running, even though you may not yet have formally labelled them as "controls". In other cases, you may have to do something extra about it to reduce the risk.
+You know where your risks are. What are you going to do about them?
 
-Stuck for ideas on what to control? Have a look at Annex A of the ISO 27001:2022 Standard, which provides 93 controls organized into four categories: Organizational, People, Physical, and Technical controls. This new structure makes it easier to identify appropriate controls for your specific risks.
+In most cases you're already doing something. Almost every organisation runs some controls, even if nobody has labelled them "controls". In other cases you'll need to do something extra.
 
-Once you've decided on what controls you'd like to implement, you start by actually implementing them. Do not forget to update your [Statement of Applicability](statement-of-applicability.md) when you've decided on your risk treatment plans.
+Stuck for ideas? Look at Annex A of ISO 27001:2022. It lists 93 controls in four groups: organisational, people, physical and technological.
 
-## ISMS control monitoring
+Once you've picked your controls, implement them. Then update your [Statement of Applicability](statement-of-applicability.md) to match your risk treatment plan.
 
-Having a control is one thing, but how do you know if the control is actually effective?
+## Monitor your controls
 
-Let's take our earlier backup failure example; Within your backup software, you should have the ability to extract a report that shows if all your servers are being backed up correctly. Download a copy of this report, save it somewhere, and keep it as evidence that you have checked the backups. Similarly, you can download (or generate) reports to prove that a specific check has been performed.
+Having a control is one thing. How do you know it works?
 
-Be sure to document how often you will perform this activity.  If you committed to doing this once a month, you need to execute this control once a month, and document evidence that you've done it, and took actions on any gaps that were identified.
+Take the backup example. Your backup software should be able to produce a report showing whether all your servers are being backed up. Download it, save it, and keep it as evidence that you checked. You can do the same for other checks.
 
-## 3rd party security controls
+Write down how often you will do each check. If you committed to once a month, do it once a month, keep the evidence, and act on any gaps you find.
 
-It is important to call out 3rd party security controls.  Let's take, for example, physical security access controls to your office building.  A.11.1 is all about physical security, the controls to your building, and how your staff gain access to your building.  What if you don't have a choice in the matter?  Some building leasing companies offer the physical security controls as part of the lease agreement, so while you're a tenant of the building, you inadvertently inherit the security controls that the building services bring you.
+## Third-party security controls
 
-Now this adds a bit of confusion to your ISMS.  On the one hand, you _could_ argue that the physical security is _out of your scope_, but, you'd be wrong.  The protection of the physical environment is very much a key tenant of the defence in depth strategy, and as the ISMS Owner, you have an obligation to ensure that these security controls are operating correctly.
+Take physical access to your office building, covered by controls such as A.7.1 (physical security perimeters) and A.7.2 (physical entry). What if you don't have a choice in how it's done? Some landlords include physical security in the lease, so as a tenant you inherit whatever the building provides.
 
-So what's the plan?  How do you then treat this particular risk?
+You could argue that physical security is out of your scope, but you'd be wrong. Protecting the physical environment is a key part of defence in depth, and as the ISMS Owner you're obliged to make sure it works.
 
-You are partially right though.  In this scenario, the operation of the security control is outsourced to a 3rd party.  In this case, the building owner has taken the responsibility to operate the physical security controls on your behalf.  As the ISMS Owner, it is your job to ensure that these controls are working as expected.
+You are partly right, though. Operating the control is outsourced to the building owner, who runs it on your behalf. Your job is to check it works as expected.
 
-Your lease contract may stipulate who can access the building, and when, and any other conditions that may exist.  As the tenant of the building, you will have a say in who can enter your part of the building.  All of this is laid out in the contract.  As part of your ISMS, this very first step should make up part of your control.  Physical access is managed by the 3rd party (building owner).  As the ISMS Owner, you can requests access logs of who has accessed the building at what times, and any anomality can trigger a follow up.
+Your lease may say who can access the building, when, and under what conditions, and as the tenant you have a say in who enters your part of it. That contract is the starting point for your control. From there, you can ask for access logs and follow up anything odd:
 
-* What if someone accessed the building at 1am?  Is that normal behaviour?
-* What if a terminated employee was able to access the building after they were terminated.  Is that normal?
-* What if the turnstiles did not work, and simply allowed anyone to access the building.  Is that normal?
+* Someone accessed the building at 1am. Is that normal?
+* A terminated employee got into the building after leaving. Is that normal?
+* The turnstiles failed and let anyone through. Is that normal?
 
-These are just some scenarios, but important ones that can be used to design controls _on your side_ of the equation.  While your team may not be the ones that physically allow individuals in the door, it is your team that needs to review the logs, and the access lists, and ensure that those basic controls are still being maintained.  As part of your regular service review with the landlord, you will also have an opportunity to review their reports, and raise any concerns with non-adherence to the required security controls.
+Use scenarios like these to design controls on your side. Your team may not be the ones letting people through the door, but your team needs to review the logs and access lists. Your regular service review with the landlord is also the place to go through their reports and raise any problems.
 
-## What if the control fails?
+## When a control fails
 
-Things won't always work the way you want.  Sometimes the backup may fail. Then what? The key point to remember is that while a control failure is not a good thing, the ISMS will expect you to take action, and improve it.
+Sometimes the backup will fail. A control failure isn't good, but the ISMS expects you to act on it and improve.
 
-Use the opportunity to perform a root cause investigation, identify why the failure occurred, and implement any improvement opportunities to prevent the control from failing again in future. Be sure to record the improvement actions, so that you can demonstrate that you have done something to make things better.
+Do a root cause investigation, fix what caused it, and record the improvement actions so you can show what you did. Keep monitoring the control. If your metrics don't improve, investigate again.
 
-By continuing to monitor the control, you should see an improvement in your metrics. If the metrics do not improve, perform another root cause investigation.
+## Risks to get you started
 
-## Types of risk to consider
+Stuck for ideas on what could go wrong? Here are some to start with.
 
-Stuck for ideas on what could go wrong?  Here's a sample of some risks to get you started.
+* Website defacement damaging your reputation
+* A customer data breach caused by compromised credentials
+* A system outage from hardware failure or cyber attack
+* Legal exposure from weak data privacy practices (GDPR and the like)
+* Shadow IT leading to data disclosure
+* Users acting on phishing emails and giving up their credentials
+* Ransomware disrupting the business and destroying data
+* A supply chain compromise affecting a third-party service
+* A misconfigured cloud service exposing sensitive data
+* Bias or security vulnerabilities in AI and machine learning systems
+* Gaps in remote work security and vulnerable endpoints
+* Social engineering aimed at your staff
 
-* Defacement of websites could lead to loss of reputation
-* Customer data breach due to credential compromise
-* System outage due to hardware failure or cyber attack
-* Legal risks due to insufficient data privacy consideration (GDPR, etc.)
-* Use of Shadow IT solutions can lead to increased risk of data disclosure
-* Users acting on phishing emails can lead to compromised credentials
-* Ransomware attacks leading to business disruption and data loss
-* Supply chain compromises affecting third-party services
-* Cloud service misconfiguration exposing sensitive data
-* AI and machine learning bias or security vulnerabilities
-* Remote work security gaps and endpoint vulnerabilities
-* Social engineering attacks targeting employees
+## Tips for a good workshop
 
-## Tips for a successful ISMS risk assessment workshop
+* Have a senior leader open the workshop. Visible management support gets people engaged.
+* Get everyone talking. The new manager who has just started may have seen things elsewhere that apply here.
+* Some leaders bulldoze their way through meetings. They can have input, but don't let them dictate the outcome.
+* Nominate a scribe to record the risks and outcomes. You'll need it as evidence for your ISO 27001 audit.
+* Risk assessment never finishes. Revisit it at least every 12 months, or when your organisation changes significantly.
 
-* Start the workshop with an introduction from a senior management leader. Having senior management buy-in will help to ensure enthusiasm and commitment from team participants.
-* Encourage participation from everyone – you need everyone's voice heard, everyone has different skill sets and experience. That brand new manager who was recently hired; they may have seen some things at their previous organization that are applicable here.
-* Some leaders may have a tendency to bulldoze their way through a meeting – where possible, do not allow senior leaders to force their view on the team. They can certainly have an input in the process, but should not be dictating the outcome of the risk assessment.
-* Nominate someone to be the scribe. Their role will be to document the risks and the outcome of the risk assessment (you will need it as evidence for your ISO27001 audit).
-* A risk assessment is a continual activity. Schedule a revisit of your risk assessment at least once every 12 months, or when there are significant changes in your organization.
-
-## In conclusion
-
-The ISMS Risk Assessment is a core component of every Information Security Management System, without an effective risk assessment you can't have an effective ISMS.
-
-Now armed with the core knowledge required to run a risk assessment, dedicate the time to do it effectively so that you can add true value to the rest of your ISMS.
-
+Without an effective risk assessment you can't have an effective ISMS, so give it the time it needs.

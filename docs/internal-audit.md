@@ -1,152 +1,132 @@
 # Internal Audit
 
-Section 9.2 of ISO27001 goes into detail on what you need to deliver to be compliant with the Internal Audit requirement. What does all of this mean?
+Clause 9.2 of ISO 27001 sets out what you need to do for internal audit. This page is for the person organising it.
 
-Think of the internal audit in the same way as you would your formal external certification audit. It is a time for your ISMS to take a deep, hard look at the internal workings of the ISMS and identify any gaps that need to be addressed.
+Treat the internal audit the way you would your external certification audit. It's the time to take a deep, hard look at how your ISMS works and find the gaps you need to fix.
 
-## Plan the internal audit
+## Plan the audit
 
-Typically, you can schedule your internal audit to happen once per year (roughly at the midway mark of your external certification visit). This timing ensures you have adequate time to address any findings before your external audit.
+ISO 27001 requires internal audits at planned intervals. I'd typically run one a year, roughly midway between external audit visits, so there's time to fix findings before the auditors come back.
 
-### Who should conduct it?
+### Choose an auditor
 
-The auditor for the internal audit needs to be impartial to the ISMS. If your organization is large enough, you may be able to nominate an auditor from a different business unit that has no stake or interest in the operation of your ISMS. You could also enlist the support of a third-party consulting company to assist you with the audit.
+The internal auditor needs to be impartial. In a large organisation you may be able to use someone from another business unit with no stake in your ISMS. You could also bring in a consulting firm. Look for:
 
-Key characteristics of an internal auditor:
-- **Independence**: Must not be responsible for the area being audited
-- **Competence**: Should understand ISO27001 requirements and audit principles
-- **Objectivity**: Must be able to provide unbiased assessment
+| Quality | What it means |
+|--|--|
+| Independence | Not responsible for the area being audited |
+| Competence | Understands ISO 27001 requirements and how to audit |
+| Objectivity | Able to give an unbiased assessment |
 
-### What is the scope?
+### Set the criteria and scope
 
-The internal audit scope should cover:
+The criteria are what you audit against:
 
-**Audit Criteria:**
-- ISO27001:2022 requirements
-- Organization's ISMS policies and procedures
-- Applicable legal and regulatory requirements
-- Contractual obligations
+* ISO 27001:2022 requirements
+* Your own ISMS policies and procedures
+* Legal and regulatory requirements that apply
+* Contractual obligations
 
-**Audit Scope:**
-- All processes within the ISMS scope
-- All locations covered by the ISMS
-- All departments and functions within scope
-- Review of [risk assessments](risk-assessment.md) and treatments
-- Effectiveness of [controls](statement-of-applicability.md)
-- [Management review](management-review.md) processes
+The scope is what you audit. Across the audit program, cover:
 
-## Audit Process
+* Every process, location, department and function within the ISMS scope
+* [Risk assessments](risk-assessment.md) and treatments
+* Whether your [controls](statement-of-applicability.md) are effective
+* The [management review](management-review.md) process
 
-### Pre-Audit Activities
+## Run the audit
 
-1. **Audit Planning**: Develop an audit plan including scope, criteria, methods, and schedule
-2. **Document Review**: Review ISMS documentation, policies, procedures, and previous audit reports
-3. **Stakeholder Communication**: Inform relevant personnel about the audit schedule and requirements
+Before the audit:
 
-### Conducting the Audit
+1. Write an audit plan covering scope, criteria, methods and schedule.
+2. Review the ISMS documentation, policies, procedures and previous audit reports.
+3. Tell the people involved when it's happening and what you need from them.
 
-1. **Opening Meeting**: Explain audit objectives, scope, criteria, and methods to auditees
-2. **Evidence Collection**: Through interviews, document reviews, and observations
-3. **Findings Documentation**: Record any non-conformities, observations, and positive findings
+During the audit:
 
-### Audit Methods
+1. Hold an opening meeting to explain the objectives, scope, criteria and methods.
+2. Collect evidence.
+3. Record non-conformities, observations and positive findings.
 
-- **Interviews**: With personnel at various levels
-- **Document Review**: Policies, procedures, records, and evidence
-- **Observation**: Of processes and activities in action
-- **Sampling**: Representative selection of evidence
+You can collect evidence in several ways:
 
-## Things to look out for
+* Interviews with people at different levels
+* Reviewing policies, procedures and records
+* Watching processes and activities happen
+* Sampling a representative selection of evidence
+
+## What to look for
 
 ### Is the ISMS working?
 
-Key questions to assess ISMS effectiveness:
-- Are policies and procedures being followed?
-- Are controls operating as intended?
-- Are [metrics and measures](measures-and-metrics.md) providing meaningful data?
-- Is the Plan-Do-Check-Act cycle functioning?
-- Are improvement actions being implemented?
+* Are people following the policies and procedures?
+* Are controls operating as intended?
+* Are your [metrics and measures](measures-and-metrics.md) telling you anything useful?
+* Is the Plan-Do-Check-Act cycle turning?
+* Are improvement actions being carried out?
 
-### Security Objectives
+### Security objectives
 
-Evaluate whether:
-- Security objectives are defined and measurable
-- Progress toward objectives is tracked
-- Objectives align with business goals
-- Resources are allocated appropriately
-- Results are reported to management
+* Are they defined, and measurable where practical?
+* Is progress against them tracked and reported to management?
+* Do they line up with business goals?
+* Do they have the resources they need?
 
-### ISO27001:2022 Compliance
+### The clauses
 
-Check compliance with all relevant clauses:
-- **Clause 4**: Context of the organization
-- **Clause 5**: Leadership and commitment
-- **Clause 6**: Planning (including risk assessment)
-- **Clause 7**: Support (resources, competence, communication)
-- **Clause 8**: Operation (risk treatment, controls)
-- **Clause 9**: Performance evaluation (monitoring, internal audit, management review)
-- **Clause 10**: Improvement (non-conformity, corrective action)
+Check compliance with each of these:
 
-### Common Audit Findings
+| Clause | Topic |
+|--|--|
+| 4 | Context of the organisation |
+| 5 | Leadership |
+| 6 | Planning, including risk assessment |
+| 7 | Support: resources, competence, awareness, communication and documented information |
+| 8 | Operation, including risk assessment and treatment |
+| 9 | Performance evaluation: monitoring, internal audit and management review |
+| 10 | Improvement, including non-conformity and corrective action |
 
-- Incomplete [risk assessments](risk-assessment.md)
-- Controls not operating effectively
-- Missing evidence of control execution
-- Inadequate [document management](document-management.md)
-- Insufficient training records
-- Management review not covering all required topics
+### Common findings
 
-## Dealing with findings
+* Incomplete [risk assessments](risk-assessment.md)
+* Controls not operating effectively
+* No evidence that a control was carried out
+* Weak [document management](document-management.md)
+* Missing training records
+* A management review that skips required topics
 
-### Types of Findings
+## Deal with the findings
 
-1. **Non-conformity**: Failure to meet a requirement
-2. **Observation**: Potential improvement opportunity
-3. **Positive Finding**: Evidence of good practice
+| Finding | Meaning |
+|--|--|
+| Non-conformity | A requirement isn't being met |
+| Observation | Something that could be improved |
+| Positive finding | Evidence of good practice |
 
-### Reporting to Management
+### Report to management
 
-The audit report should include:
-- Executive summary of audit results
-- Details of non-conformities and observations
-- Evidence supporting findings
-- Recommendations for improvement
-- Conclusion on ISMS effectiveness
+The audit report should have an executive summary, the non-conformities and observations with their evidence, recommendations, and a conclusion on how effective the ISMS is.
 
-### Root Cause Analysis
+### Fix the causes
 
 For each non-conformity:
-- Identify the immediate cause
-- Determine the root cause
-- Develop corrective actions
-- Implement and verify effectiveness
-- Prevent recurrence
 
-### Follow-up Actions
+1. Correct the immediate problem.
+2. Find the root cause.
+3. Plan corrective actions, each with an owner and a date.
+4. Track them until they're done.
+5. Check they worked and the problem hasn't come back.
+6. Close the finding.
 
-1. **Corrective Action Plans**: Address non-conformities with specific timelines
-2. **Responsibility Assignment**: Designate owners for each action
-3. **Progress Monitoring**: Track implementation status
-4. **Verification**: Confirm corrective actions are effective
-5. **Closure**: Close findings when satisfactorily addressed
+## Keep records
 
-## Documentation
+Keep these as evidence:
 
-Maintain records of:
-- Audit program and plans
-- Audit reports
-- Non-conformity reports
-- Corrective action plans
-- Evidence of corrective action implementation
-- Follow-up audit results
+* The audit program and plans
+* Audit reports
+* Non-conformity reports
+* Corrective action plans
+* Proof the corrective actions were carried out
+* Follow-up audit results
 
-## Continuous Improvement
-
-Use internal audit results to:
-- Identify trends and systemic issues
-- Improve ISMS processes
-- Enhance audit program effectiveness
-- Provide input for [management review](management-review.md)
-- Support certification maintenance
-
-The internal audit is a valuable tool for ensuring your ISMS remains effective and aligned with ISO27001:2022 requirements while driving continuous improvement within your organization.
+Look across your audits for trends and recurring problems, and take the results to your [management review](management-review.md).
